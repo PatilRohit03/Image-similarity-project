@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+tensorflow
+numpy
+scikit-image
+Pillowpip install -r requirements.txt
